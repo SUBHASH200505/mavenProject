@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-10T09:45:17 IST" name="Default suite" finished-at="2026-04-10T09:45:19 IST" duration-ms="1848">
+    <groups>
+    </groups>
+    <test started-at="2026-04-10T09:45:17 IST" name="Default test" finished-at="2026-04-10T09:45:19 IST" duration-ms="1848">
+      <class name="employee.AddEmployeeWithoutEmail">
+        <test-method signature="add()[pri:0, instance:employee.AddEmployeeWithoutEmail@7c729a55]" started-at="2026-04-10T09:45:17 IST" name="add" finished-at="2026-04-10T09:45:19 IST" duration-ms="1801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add -->
+      </class> <!-- employee.AddEmployeeWithoutEmail -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
